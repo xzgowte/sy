@@ -32,6 +32,8 @@ RUN \
 
 WORKDIR ${APP_HOME}
 
+ADD config.yaml config.yaml
+
 RUN mkdir -p config
 
 RUN \
